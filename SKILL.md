@@ -1,8 +1,3 @@
----
-name: rust-coding-skills
-description: "The Rust Coding Skill makes Claude a disciplined Rust engineer. It delivers safe, idiomatic code by reasoning through ownership, lifetimes, and APIs first. Philosophy: clarity over cleverness. Make illegal states unrepresentable.  Workflow: choose struct, enum, or newtype. Select traits like Debug, From, TryFrom. Use macros only when simpler. Model logic with state machines. Organize by domain.  Implement idiomatically: constructors, getters, mutators, then logic. Return Result, avoid panic.  Always explain trade-offs: builder vs new, enum vs bool, Arc vs channels, slices vs owned."
----
-
 # Rust Coding Skill
 
 > A systematic skill for writing safe, idiomatic, and maintainable Rust code.
